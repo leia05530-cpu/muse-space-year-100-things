@@ -1,0 +1,8 @@
+{
+  "description": "年度100件事清单目标完成率年终回顾明年计划",
+  "entry": "client/dist/index.html",
+  "name": "年度复盘100件事",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "year-100-things"
+}
